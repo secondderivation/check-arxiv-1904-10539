@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1904.10539v1"
+version: 0.1.0-rc1
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1904-10539
+references:
+  - type: article
+    title: "Diversity in density profiles of self-interacting dark matter satellite halos"
+    authors:
+      - name: "F. Kahlhoefer"
+      - name: "M. Kaplinghat"
+      - name: "T. R. Slatyer"
+      - name: "C.-L. Wu"
+    doi: 10.1088/1475-7516/2019/12/010
+    url: https://arxiv.org/abs/1904.10539v1
